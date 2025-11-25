@@ -1,0 +1,74 @@
+# ===============================
+# Python Cache & Temporary Files
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+
+# Jupyter Notebook Checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# ===============================
+# OS-Specific System Files
+# ===============================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Database Exports
+# ===============================
+*.sql
+*.csv
+*.db
+
+# ===============================
+# Video Files
+# ===============================
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# ===============================
+# IDE & Editor Files
+# ===============================
+.vscode/
+.idea/
+*.swp
+
+# ===============================
+# Arduino / ESP32 Build Files
+# ===============================
+*.hex
+*.elf
+*.bin
+build/
+arduino_build*/
+arduino_cache*/
+
+# ===============================
+# Python Config Files (Sensitive)
+# ===============================
+config.py
+*.env
+
+# ===============================
+# Backup Files
+# ===============================
+*.bak
+*.tmp
+*.temp

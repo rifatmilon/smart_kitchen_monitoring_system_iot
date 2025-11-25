@@ -1,0 +1,32 @@
+Smart Kitchen Monitoring System – Requirements
+====================================================
+
+[Arduino / ESP32 Environment]
+- Arduino IDE 1.8.x or Arduino IDE 2.x
+- ESP32 board support package:
+  - Vendor: Espressif Systems
+  - Boards Manager URL:
+    https://dl.espressif.com/dl/package_esp32_index.json
+  - Example board: "ESP32 Dev Module"
+
+[Arduino Libraries]  (install via Library Manager)
+- DHT sensor library (by Adafruit)
+- Adafruit Unified Sensor
+
+Note:
+- The following headers are provided by the ESP32 core / Arduino framework:
+  - <Arduino.h>
+  - <WiFi.h>
+  - <WebServer.h>
+  - <SPIFFS.h>
+
+[Hardware Components]
+- 1 × ESP32 development board
+- 1 × DHT11 temperature & humidity sensor (connected to GPIO 16)
+- 1 × MQ2 gas sensor (analog output to GPIO 34)
+- 1 × PIR motion sensor (connected to GPIO 35)
+- 1 × Relay for exhaust fan (GPIO 27, active LOW)
+- 1 × Relay for kitchen light (GPIO 26, active LOW)
+- 1 × Active buzzer (GPIO 25)
+- 1 × 5V power supply (and USB cable for programming)
+- Supporting components: wiring, breadboard or PCB, connectors as needed
